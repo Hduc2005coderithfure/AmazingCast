@@ -65,3 +65,12 @@ bash backend/scripts/gen_types.sh
 - Khởi tạo git repo + remote GitHub để mở PR và cho CI chạy bước kiểm tra đồng bộ `openapi.json` ↔ TS.
 - T-102: tạo staging (Supabase, Vercel, Render/Railway) và tự nhập secret thật.
 - Codex chưa được giao việc (theo `D-017`, nhận T-303/T-304 ở GĐ2–3).
+
+### PO duyệt toàn bộ GĐ0 (`D-018`) + đưa code lên GitHub
+- PO duyệt: `/contact` không cần đăng nhập, 4 role, 10 ảnh/hồ sơ, 5 ảnh/đơn ứng tuyển, tên pháp lý `CÔNG TY TNHH DỊCH VỤ GIẢI TRÍ AMAZING CAST`, ma trận RBAC & endpoint. Ghi `D-018` vào `DECISIONS.md`; `SPEC.md` → `APPROVED`; T-002..T-005 → `DONE`.
+- Sửa `ApplicationCreate.photo_upload_ids` tối đa 5, sinh lại `openapi.json` + TS; `16 passed`, ruff sạch.
+- Khởi tạo git, đẩy lên `github.com/Hduc2005coderithfure/AmazingCast`:
+  - `main`: tài liệu GĐ0.
+  - `be/gd1-backend-skeleton`: T-004, T-101, T-103 (+ nhật ký này).
+  - `fe/gd1-talents`: T-104, xếp chồng trên nhánh backend (merge backend trước).
+- Chưa có `gh` CLI nên PR mở bằng link compare; Claude không tự merge.
