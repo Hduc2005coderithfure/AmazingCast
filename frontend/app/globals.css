@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #050b18;
+  --navy-900: #0a1428;
+  --navy-850: #0e1c36;
+  --navy-800: #132548;
+  --navy-700: #1e3766;
+  --navy-line: rgba(148, 179, 226, 0.16);
+  --navy-line-strong: rgba(148, 179, 226, 0.32);
+  --ink-primary: #f4f7fc;
+  --ink-secondary: #9bb0d3;
+  --ink-muted: #6f87b0;
+  --accent-gold: #e8c56e;
+  --accent-cobalt: #4ea8ff;
+}
+
+@theme inline {
+  --color-background: var(--navy-950);
+  --color-foreground: var(--ink-primary);
+  --font-sans: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  background-color: var(--navy-950);
+  color: var(--ink-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--navy-950);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(56, 118, 228, 0.24), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 88% 12%, rgba(232, 197, 110, 0.08), transparent 65%);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(148, 179, 226, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 179, 226, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.navy-glass {
+  background: rgba(10, 20, 40, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.navy-card {
+  background: linear-gradient(165deg, rgba(19, 37, 72, 0.85) 0%, rgba(10, 20, 40, 0.92) 100%);
+  border: 1px solid var(--navy-line);
+}
+
+.navy-card-hover {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.navy-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(232, 197, 110, 0.45);
+  box-shadow: 0 20px 44px -16px rgba(2, 7, 18, 0.85), 0 0 0 1px rgba(232, 197, 110, 0.16);
+}
